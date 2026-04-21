@@ -1,5 +1,7 @@
 # lora_zoo
 
+**Repository:** [github.com/idil-gorgulu/lora-zoo](https://github.com/idil-gorgulu/lora-zoo)
+
 Training pipeline to fine-tune **B-LoRA** and **UnZipLoRA** on the images in `_dataset_/`, with SLURM job scripts for cluster runs.
 
 Upstream code is vendored under `blora/` ([B-LoRA](https://github.com/yardenfren1996/B-LoRA)) and `unziplora/` ([UnZipLoRA](https://github.com/changLiu77/UnZipLoRA)).
