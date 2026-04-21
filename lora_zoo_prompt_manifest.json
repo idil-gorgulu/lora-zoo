@@ -1,0 +1,602 @@
+[
+  {
+    "image_id": "00",
+    "blora_instance_prompt": "A 00",
+    "unziplora_instance_prompt": "A 00 in 00 style",
+    "unziplora_content_forward_prompt": "A 00",
+    "unziplora_style_forward_prompt": "An image in 00 style",
+    "inference_prompt_examples": [
+      "A 00 in 00 style",
+      "An image in 00 style",
+      "A 00 subject"
+    ]
+  },
+  {
+    "image_id": "01",
+    "blora_instance_prompt": "A 01",
+    "unziplora_instance_prompt": "A 01 in 01 style",
+    "unziplora_content_forward_prompt": "A 01",
+    "unziplora_style_forward_prompt": "An image in 01 style",
+    "inference_prompt_examples": [
+      "A 01 in 01 style",
+      "An image in 01 style",
+      "A 01 subject"
+    ]
+  },
+  {
+    "image_id": "02",
+    "blora_instance_prompt": "A 02",
+    "unziplora_instance_prompt": "A 02 in 02 style",
+    "unziplora_content_forward_prompt": "A 02",
+    "unziplora_style_forward_prompt": "An image in 02 style",
+    "inference_prompt_examples": [
+      "A 02 in 02 style",
+      "An image in 02 style",
+      "A 02 subject"
+    ]
+  },
+  {
+    "image_id": "03",
+    "blora_instance_prompt": "A 03",
+    "unziplora_instance_prompt": "A 03 in 03 style",
+    "unziplora_content_forward_prompt": "A 03",
+    "unziplora_style_forward_prompt": "An image in 03 style",
+    "inference_prompt_examples": [
+      "A 03 in 03 style",
+      "An image in 03 style",
+      "A 03 subject"
+    ]
+  },
+  {
+    "image_id": "04",
+    "blora_instance_prompt": "A 04",
+    "unziplora_instance_prompt": "A 04 in 04 style",
+    "unziplora_content_forward_prompt": "A 04",
+    "unziplora_style_forward_prompt": "An image in 04 style",
+    "inference_prompt_examples": [
+      "A 04 in 04 style",
+      "An image in 04 style",
+      "A 04 subject"
+    ]
+  },
+  {
+    "image_id": "05",
+    "blora_instance_prompt": "A 05",
+    "unziplora_instance_prompt": "A 05 in 05 style",
+    "unziplora_content_forward_prompt": "A 05",
+    "unziplora_style_forward_prompt": "An image in 05 style",
+    "inference_prompt_examples": [
+      "A 05 in 05 style",
+      "An image in 05 style",
+      "A 05 subject"
+    ]
+  },
+  {
+    "image_id": "06",
+    "blora_instance_prompt": "A 06",
+    "unziplora_instance_prompt": "A 06 in 06 style",
+    "unziplora_content_forward_prompt": "A 06",
+    "unziplora_style_forward_prompt": "An image in 06 style",
+    "inference_prompt_examples": [
+      "A 06 in 06 style",
+      "An image in 06 style",
+      "A 06 subject"
+    ]
+  },
+  {
+    "image_id": "07",
+    "blora_instance_prompt": "A 07",
+    "unziplora_instance_prompt": "A 07 in 07 style",
+    "unziplora_content_forward_prompt": "A 07",
+    "unziplora_style_forward_prompt": "An image in 07 style",
+    "inference_prompt_examples": [
+      "A 07 in 07 style",
+      "An image in 07 style",
+      "A 07 subject"
+    ]
+  },
+  {
+    "image_id": "08",
+    "blora_instance_prompt": "A 08",
+    "unziplora_instance_prompt": "A 08 in 08 style",
+    "unziplora_content_forward_prompt": "A 08",
+    "unziplora_style_forward_prompt": "An image in 08 style",
+    "inference_prompt_examples": [
+      "A 08 in 08 style",
+      "An image in 08 style",
+      "A 08 subject"
+    ]
+  },
+  {
+    "image_id": "09",
+    "blora_instance_prompt": "A 09",
+    "unziplora_instance_prompt": "A 09 in 09 style",
+    "unziplora_content_forward_prompt": "A 09",
+    "unziplora_style_forward_prompt": "An image in 09 style",
+    "inference_prompt_examples": [
+      "A 09 in 09 style",
+      "An image in 09 style",
+      "A 09 subject"
+    ]
+  },
+  {
+    "image_id": "10",
+    "blora_instance_prompt": "A 10",
+    "unziplora_instance_prompt": "A 10 in 10 style",
+    "unziplora_content_forward_prompt": "A 10",
+    "unziplora_style_forward_prompt": "An image in 10 style",
+    "inference_prompt_examples": [
+      "A 10 in 10 style",
+      "An image in 10 style",
+      "A 10 subject"
+    ]
+  },
+  {
+    "image_id": "11",
+    "blora_instance_prompt": "A 11",
+    "unziplora_instance_prompt": "A 11 in 11 style",
+    "unziplora_content_forward_prompt": "A 11",
+    "unziplora_style_forward_prompt": "An image in 11 style",
+    "inference_prompt_examples": [
+      "A 11 in 11 style",
+      "An image in 11 style",
+      "A 11 subject"
+    ]
+  },
+  {
+    "image_id": "12",
+    "blora_instance_prompt": "A 12",
+    "unziplora_instance_prompt": "A 12 in 12 style",
+    "unziplora_content_forward_prompt": "A 12",
+    "unziplora_style_forward_prompt": "An image in 12 style",
+    "inference_prompt_examples": [
+      "A 12 in 12 style",
+      "An image in 12 style",
+      "A 12 subject"
+    ]
+  },
+  {
+    "image_id": "13",
+    "blora_instance_prompt": "A 13",
+    "unziplora_instance_prompt": "A 13 in 13 style",
+    "unziplora_content_forward_prompt": "A 13",
+    "unziplora_style_forward_prompt": "An image in 13 style",
+    "inference_prompt_examples": [
+      "A 13 in 13 style",
+      "An image in 13 style",
+      "A 13 subject"
+    ]
+  },
+  {
+    "image_id": "14",
+    "blora_instance_prompt": "A 14",
+    "unziplora_instance_prompt": "A 14 in 14 style",
+    "unziplora_content_forward_prompt": "A 14",
+    "unziplora_style_forward_prompt": "An image in 14 style",
+    "inference_prompt_examples": [
+      "A 14 in 14 style",
+      "An image in 14 style",
+      "A 14 subject"
+    ]
+  },
+  {
+    "image_id": "15",
+    "blora_instance_prompt": "A 15",
+    "unziplora_instance_prompt": "A 15 in 15 style",
+    "unziplora_content_forward_prompt": "A 15",
+    "unziplora_style_forward_prompt": "An image in 15 style",
+    "inference_prompt_examples": [
+      "A 15 in 15 style",
+      "An image in 15 style",
+      "A 15 subject"
+    ]
+  },
+  {
+    "image_id": "16",
+    "blora_instance_prompt": "A 16",
+    "unziplora_instance_prompt": "A 16 in 16 style",
+    "unziplora_content_forward_prompt": "A 16",
+    "unziplora_style_forward_prompt": "An image in 16 style",
+    "inference_prompt_examples": [
+      "A 16 in 16 style",
+      "An image in 16 style",
+      "A 16 subject"
+    ]
+  },
+  {
+    "image_id": "17",
+    "blora_instance_prompt": "A 17",
+    "unziplora_instance_prompt": "A 17 in 17 style",
+    "unziplora_content_forward_prompt": "A 17",
+    "unziplora_style_forward_prompt": "An image in 17 style",
+    "inference_prompt_examples": [
+      "A 17 in 17 style",
+      "An image in 17 style",
+      "A 17 subject"
+    ]
+  },
+  {
+    "image_id": "18",
+    "blora_instance_prompt": "A 18",
+    "unziplora_instance_prompt": "A 18 in 18 style",
+    "unziplora_content_forward_prompt": "A 18",
+    "unziplora_style_forward_prompt": "An image in 18 style",
+    "inference_prompt_examples": [
+      "A 18 in 18 style",
+      "An image in 18 style",
+      "A 18 subject"
+    ]
+  },
+  {
+    "image_id": "19",
+    "blora_instance_prompt": "A 19",
+    "unziplora_instance_prompt": "A 19 in 19 style",
+    "unziplora_content_forward_prompt": "A 19",
+    "unziplora_style_forward_prompt": "An image in 19 style",
+    "inference_prompt_examples": [
+      "A 19 in 19 style",
+      "An image in 19 style",
+      "A 19 subject"
+    ]
+  },
+  {
+    "image_id": "20",
+    "blora_instance_prompt": "A 20",
+    "unziplora_instance_prompt": "A 20 in 20 style",
+    "unziplora_content_forward_prompt": "A 20",
+    "unziplora_style_forward_prompt": "An image in 20 style",
+    "inference_prompt_examples": [
+      "A 20 in 20 style",
+      "An image in 20 style",
+      "A 20 subject"
+    ]
+  },
+  {
+    "image_id": "21",
+    "blora_instance_prompt": "A 21",
+    "unziplora_instance_prompt": "A 21 in 21 style",
+    "unziplora_content_forward_prompt": "A 21",
+    "unziplora_style_forward_prompt": "An image in 21 style",
+    "inference_prompt_examples": [
+      "A 21 in 21 style",
+      "An image in 21 style",
+      "A 21 subject"
+    ]
+  },
+  {
+    "image_id": "22",
+    "blora_instance_prompt": "A 22",
+    "unziplora_instance_prompt": "A 22 in 22 style",
+    "unziplora_content_forward_prompt": "A 22",
+    "unziplora_style_forward_prompt": "An image in 22 style",
+    "inference_prompt_examples": [
+      "A 22 in 22 style",
+      "An image in 22 style",
+      "A 22 subject"
+    ]
+  },
+  {
+    "image_id": "23",
+    "blora_instance_prompt": "A 23",
+    "unziplora_instance_prompt": "A 23 in 23 style",
+    "unziplora_content_forward_prompt": "A 23",
+    "unziplora_style_forward_prompt": "An image in 23 style",
+    "inference_prompt_examples": [
+      "A 23 in 23 style",
+      "An image in 23 style",
+      "A 23 subject"
+    ]
+  },
+  {
+    "image_id": "24",
+    "blora_instance_prompt": "A 24",
+    "unziplora_instance_prompt": "A 24 in 24 style",
+    "unziplora_content_forward_prompt": "A 24",
+    "unziplora_style_forward_prompt": "An image in 24 style",
+    "inference_prompt_examples": [
+      "A 24 in 24 style",
+      "An image in 24 style",
+      "A 24 subject"
+    ]
+  },
+  {
+    "image_id": "25",
+    "blora_instance_prompt": "A 25",
+    "unziplora_instance_prompt": "A 25 in 25 style",
+    "unziplora_content_forward_prompt": "A 25",
+    "unziplora_style_forward_prompt": "An image in 25 style",
+    "inference_prompt_examples": [
+      "A 25 in 25 style",
+      "An image in 25 style",
+      "A 25 subject"
+    ]
+  },
+  {
+    "image_id": "26",
+    "blora_instance_prompt": "A 26",
+    "unziplora_instance_prompt": "A 26 in 26 style",
+    "unziplora_content_forward_prompt": "A 26",
+    "unziplora_style_forward_prompt": "An image in 26 style",
+    "inference_prompt_examples": [
+      "A 26 in 26 style",
+      "An image in 26 style",
+      "A 26 subject"
+    ]
+  },
+  {
+    "image_id": "27",
+    "blora_instance_prompt": "A 27",
+    "unziplora_instance_prompt": "A 27 in 27 style",
+    "unziplora_content_forward_prompt": "A 27",
+    "unziplora_style_forward_prompt": "An image in 27 style",
+    "inference_prompt_examples": [
+      "A 27 in 27 style",
+      "An image in 27 style",
+      "A 27 subject"
+    ]
+  },
+  {
+    "image_id": "28",
+    "blora_instance_prompt": "A 28",
+    "unziplora_instance_prompt": "A 28 in 28 style",
+    "unziplora_content_forward_prompt": "A 28",
+    "unziplora_style_forward_prompt": "An image in 28 style",
+    "inference_prompt_examples": [
+      "A 28 in 28 style",
+      "An image in 28 style",
+      "A 28 subject"
+    ]
+  },
+  {
+    "image_id": "29",
+    "blora_instance_prompt": "A 29",
+    "unziplora_instance_prompt": "A 29 in 29 style",
+    "unziplora_content_forward_prompt": "A 29",
+    "unziplora_style_forward_prompt": "An image in 29 style",
+    "inference_prompt_examples": [
+      "A 29 in 29 style",
+      "An image in 29 style",
+      "A 29 subject"
+    ]
+  },
+  {
+    "image_id": "30",
+    "blora_instance_prompt": "A 30",
+    "unziplora_instance_prompt": "A 30 in 30 style",
+    "unziplora_content_forward_prompt": "A 30",
+    "unziplora_style_forward_prompt": "An image in 30 style",
+    "inference_prompt_examples": [
+      "A 30 in 30 style",
+      "An image in 30 style",
+      "A 30 subject"
+    ]
+  },
+  {
+    "image_id": "31",
+    "blora_instance_prompt": "A 31",
+    "unziplora_instance_prompt": "A 31 in 31 style",
+    "unziplora_content_forward_prompt": "A 31",
+    "unziplora_style_forward_prompt": "An image in 31 style",
+    "inference_prompt_examples": [
+      "A 31 in 31 style",
+      "An image in 31 style",
+      "A 31 subject"
+    ]
+  },
+  {
+    "image_id": "32",
+    "blora_instance_prompt": "A 32",
+    "unziplora_instance_prompt": "A 32 in 32 style",
+    "unziplora_content_forward_prompt": "A 32",
+    "unziplora_style_forward_prompt": "An image in 32 style",
+    "inference_prompt_examples": [
+      "A 32 in 32 style",
+      "An image in 32 style",
+      "A 32 subject"
+    ]
+  },
+  {
+    "image_id": "33",
+    "blora_instance_prompt": "A 33",
+    "unziplora_instance_prompt": "A 33 in 33 style",
+    "unziplora_content_forward_prompt": "A 33",
+    "unziplora_style_forward_prompt": "An image in 33 style",
+    "inference_prompt_examples": [
+      "A 33 in 33 style",
+      "An image in 33 style",
+      "A 33 subject"
+    ]
+  },
+  {
+    "image_id": "34",
+    "blora_instance_prompt": "A 34",
+    "unziplora_instance_prompt": "A 34 in 34 style",
+    "unziplora_content_forward_prompt": "A 34",
+    "unziplora_style_forward_prompt": "An image in 34 style",
+    "inference_prompt_examples": [
+      "A 34 in 34 style",
+      "An image in 34 style",
+      "A 34 subject"
+    ]
+  },
+  {
+    "image_id": "35",
+    "blora_instance_prompt": "A 35",
+    "unziplora_instance_prompt": "A 35 in 35 style",
+    "unziplora_content_forward_prompt": "A 35",
+    "unziplora_style_forward_prompt": "An image in 35 style",
+    "inference_prompt_examples": [
+      "A 35 in 35 style",
+      "An image in 35 style",
+      "A 35 subject"
+    ]
+  },
+  {
+    "image_id": "36",
+    "blora_instance_prompt": "A 36",
+    "unziplora_instance_prompt": "A 36 in 36 style",
+    "unziplora_content_forward_prompt": "A 36",
+    "unziplora_style_forward_prompt": "An image in 36 style",
+    "inference_prompt_examples": [
+      "A 36 in 36 style",
+      "An image in 36 style",
+      "A 36 subject"
+    ]
+  },
+  {
+    "image_id": "37",
+    "blora_instance_prompt": "A 37",
+    "unziplora_instance_prompt": "A 37 in 37 style",
+    "unziplora_content_forward_prompt": "A 37",
+    "unziplora_style_forward_prompt": "An image in 37 style",
+    "inference_prompt_examples": [
+      "A 37 in 37 style",
+      "An image in 37 style",
+      "A 37 subject"
+    ]
+  },
+  {
+    "image_id": "38",
+    "blora_instance_prompt": "A 38",
+    "unziplora_instance_prompt": "A 38 in 38 style",
+    "unziplora_content_forward_prompt": "A 38",
+    "unziplora_style_forward_prompt": "An image in 38 style",
+    "inference_prompt_examples": [
+      "A 38 in 38 style",
+      "An image in 38 style",
+      "A 38 subject"
+    ]
+  },
+  {
+    "image_id": "39",
+    "blora_instance_prompt": "A 39",
+    "unziplora_instance_prompt": "A 39 in 39 style",
+    "unziplora_content_forward_prompt": "A 39",
+    "unziplora_style_forward_prompt": "An image in 39 style",
+    "inference_prompt_examples": [
+      "A 39 in 39 style",
+      "An image in 39 style",
+      "A 39 subject"
+    ]
+  },
+  {
+    "image_id": "40",
+    "blora_instance_prompt": "A 40",
+    "unziplora_instance_prompt": "A 40 in 40 style",
+    "unziplora_content_forward_prompt": "A 40",
+    "unziplora_style_forward_prompt": "An image in 40 style",
+    "inference_prompt_examples": [
+      "A 40 in 40 style",
+      "An image in 40 style",
+      "A 40 subject"
+    ]
+  },
+  {
+    "image_id": "41",
+    "blora_instance_prompt": "A 41",
+    "unziplora_instance_prompt": "A 41 in 41 style",
+    "unziplora_content_forward_prompt": "A 41",
+    "unziplora_style_forward_prompt": "An image in 41 style",
+    "inference_prompt_examples": [
+      "A 41 in 41 style",
+      "An image in 41 style",
+      "A 41 subject"
+    ]
+  },
+  {
+    "image_id": "42",
+    "blora_instance_prompt": "A 42",
+    "unziplora_instance_prompt": "A 42 in 42 style",
+    "unziplora_content_forward_prompt": "A 42",
+    "unziplora_style_forward_prompt": "An image in 42 style",
+    "inference_prompt_examples": [
+      "A 42 in 42 style",
+      "An image in 42 style",
+      "A 42 subject"
+    ]
+  },
+  {
+    "image_id": "43",
+    "blora_instance_prompt": "A 43",
+    "unziplora_instance_prompt": "A 43 in 43 style",
+    "unziplora_content_forward_prompt": "A 43",
+    "unziplora_style_forward_prompt": "An image in 43 style",
+    "inference_prompt_examples": [
+      "A 43 in 43 style",
+      "An image in 43 style",
+      "A 43 subject"
+    ]
+  },
+  {
+    "image_id": "44",
+    "blora_instance_prompt": "A 44",
+    "unziplora_instance_prompt": "A 44 in 44 style",
+    "unziplora_content_forward_prompt": "A 44",
+    "unziplora_style_forward_prompt": "An image in 44 style",
+    "inference_prompt_examples": [
+      "A 44 in 44 style",
+      "An image in 44 style",
+      "A 44 subject"
+    ]
+  },
+  {
+    "image_id": "45",
+    "blora_instance_prompt": "A 45",
+    "unziplora_instance_prompt": "A 45 in 45 style",
+    "unziplora_content_forward_prompt": "A 45",
+    "unziplora_style_forward_prompt": "An image in 45 style",
+    "inference_prompt_examples": [
+      "A 45 in 45 style",
+      "An image in 45 style",
+      "A 45 subject"
+    ]
+  },
+  {
+    "image_id": "46",
+    "blora_instance_prompt": "A 46",
+    "unziplora_instance_prompt": "A 46 in 46 style",
+    "unziplora_content_forward_prompt": "A 46",
+    "unziplora_style_forward_prompt": "An image in 46 style",
+    "inference_prompt_examples": [
+      "A 46 in 46 style",
+      "An image in 46 style",
+      "A 46 subject"
+    ]
+  },
+  {
+    "image_id": "47",
+    "blora_instance_prompt": "A 47",
+    "unziplora_instance_prompt": "A 47 in 47 style",
+    "unziplora_content_forward_prompt": "A 47",
+    "unziplora_style_forward_prompt": "An image in 47 style",
+    "inference_prompt_examples": [
+      "A 47 in 47 style",
+      "An image in 47 style",
+      "A 47 subject"
+    ]
+  },
+  {
+    "image_id": "48",
+    "blora_instance_prompt": "A 48",
+    "unziplora_instance_prompt": "A 48 in 48 style",
+    "unziplora_content_forward_prompt": "A 48",
+    "unziplora_style_forward_prompt": "An image in 48 style",
+    "inference_prompt_examples": [
+      "A 48 in 48 style",
+      "An image in 48 style",
+      "A 48 subject"
+    ]
+  },
+  {
+    "image_id": "49",
+    "blora_instance_prompt": "A 49",
+    "unziplora_instance_prompt": "A 49 in 49 style",
+    "unziplora_content_forward_prompt": "A 49",
+    "unziplora_style_forward_prompt": "An image in 49 style",
+    "inference_prompt_examples": [
+      "A 49 in 49 style",
+      "An image in 49 style",
+      "A 49 subject"
+    ]
+  }
+]
